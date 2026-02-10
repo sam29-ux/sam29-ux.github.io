@@ -1,0 +1,5 @@
+{
+  "name": "Engineering Command Center",
+  "description": "A high-end terminal-style personal dashboard for a Technical Support Engineer, featuring system logs, video documentation, and an AI-powered technical assistant.",
+  "requestFramePermissions": []
+}
